@@ -1,0 +1,13 @@
+# Normaliza finales de línea a LF (evita ruido CRLF en Windows).
+* text=auto eol=lf
+
+Dockerfile text eol=lf
+
+# Binarios (no normalizar / no diff textual)
+*.png  binary
+*.jpg  binary
+*.webp binary
+*.avif binary
+*.ico  binary
+*.woff binary
+*.woff2 binary
